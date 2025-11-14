@@ -1,0 +1,71 @@
+.table-wrapper {
+    width: 100%;
+    overflow-x: auto;
+    background: #ffffff;
+    border: 1px solid #e4e6ef;
+    border-radius: 14px;
+    box-shadow: 0 6px 20px rgba(0, 0, 0, 0.08);
+    padding: 0;
+}
+
+.student-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-family: "Inter", sans-serif;
+}
+
+.student-table thead {
+    background: linear-gradient(to right, #6e8efb, #a777e3);
+    color: white;
+}
+
+.student-table th {
+    padding: 15px 20px;
+    font-weight: 600;
+    text-align: left;
+    font-size: 14px;
+    cursor: pointer;
+    user-select: none;
+    letter-spacing: 0.3px;
+}
+
+.student-table th:hover {
+    opacity: 0.92;
+}
+
+.sort-icon {
+    margin-left: 8px;
+    width: 16px;
+    height: 16px;
+    color: #fff;
+}
+
+.student-table td {
+    padding: 15px 20px;
+    font-size: 14px;
+    border-bottom: 1px solid #f1f1f5;
+    color: #444;
+}
+
+.student-row-id {
+    color: #6e8efb;
+    font-weight: 600;
+}
+
+.student-row-name {
+    color: #222;
+    font-weight: 600;
+}
+
+.student-row:hover {
+    background: #f7f9ff;
+    /* Soft blue LMS tone */
+    transition: 0.2s ease-in-out;
+}
+
+.no-data {
+    text-align: center;
+    padding: 40px 0;
+    color: #888;
+    font-size: 15px;
+}
